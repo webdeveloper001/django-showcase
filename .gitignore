@@ -15,3 +15,5 @@ example_project/media/screenshots
 dist
 build
 docs/_build
+config.bat
+node_modules
